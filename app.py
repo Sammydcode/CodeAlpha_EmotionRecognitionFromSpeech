@@ -110,4 +110,3 @@ if upload is not None:
     st.write(f"Confidence: {probs[pred].item():.0%}")
     st.bar_chart(dict(zip(labels, probs.tolist())))
 
-
