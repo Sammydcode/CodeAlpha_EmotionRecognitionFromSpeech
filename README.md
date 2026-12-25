@@ -20,7 +20,7 @@ Give the app a voice clip of about 3 seconds. It returns:
 3. Cut or pad the clip to exactly 3 seconds.
 4. Scale the volume so the loudest point is 1.
 5. Extract 40 MFCCs (a compact description of how the sound is shaped) and 40 delta features (how fast those MFCCs change), giving an input of 80 rows by 301 time steps.
-6. Standardise the numbers with the mean and standard deviation of the training set (`mfcc_mean.npy`, `mfcc_std.npy`).
+6. Standardise the numbers with the mean and standard deviation of the training set (`mfcc_mean_3.npy`, `mfcc_std_3.npy`).
 
 **2. The model** (`EmotionNet`)
 
@@ -85,7 +85,7 @@ Then open the link Streamlit prints in the terminal (usually `http://localhost:8
 | `model.py` | The `EmotionNet` model class |
 | `emotion_model_v3.pt` | Final trained weights used by the app (v1 and v2 are earlier versions; v4 will use a pretrained model) |
 | `label_classes.json` | Emotion names, in the order the model uses |
-| `mfcc_mean.npy`, `mfcc_std.npy` | Training mean and standard deviation for scaling the features |
+| `mfcc_mean_3.npy`, `mfcc_std_3.npy` | Training mean and standard deviation for scaling the features |
 | `CodeAlpha_EmotionRecognitionFromSpeech.ipynb` | The full training notebook |
 | `requirements.txt` | Python packages needed |
 
