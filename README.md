@@ -2,7 +2,7 @@
 
 A deep learning model that listens to a short voice clip and predicts the speaker's emotion. It is built with PyTorch (a CNN + bidirectional LSTM) and comes with a Streamlit web app where you can upload a `.wav` file or record your voice and see the prediction.
 
-**Live demo:** _add your Streamlit link here after deploying_
+**Live demo:** [Try the app](https://codealphaemotionrecognitionfromspeech-sammyreels.streamlit.app/)
 
 ## What it does
 
